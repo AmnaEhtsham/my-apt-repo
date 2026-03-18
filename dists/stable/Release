@@ -1,0 +1,24 @@
+Origin: MyRepo
+Label: MyRepo
+Suite: stable
+Codename: stable
+Architectures: amd64
+Components: main
+Description: My Hello World repo
+Date: Wed, 18 Mar 2026 06:42:20 +0000
+MD5Sum:
+ 93ea8fa086db52f55c6886421679d150              169 Release
+ 4143550be80c61de2283528b4326a5e6              331 main/binary-amd64/Packages
+ 5d197d973c6286173206bf1115de4e1b              275 main/binary-amd64/Packages.gz
+SHA1:
+ a995c8a1056176186bee7a13812d10759a292f6e              169 Release
+ 9bd5b3511bb2491e448b26229db560d2ca9cc26a              331 main/binary-amd64/Packages
+ 41f607a235a329383fffa9594a143855f9c66c3b              275 main/binary-amd64/Packages.gz
+SHA256:
+ b4b6862022f3ec5f3dcdeb95e5bcd9b574edd67304267e19fbf88061dfb3e087              169 Release
+ 4f2cba5fb7e233bf7f90bf10b678fcaff6145bb87432628a58d3f6ffd795776a              331 main/binary-amd64/Packages
+ 33ba9d08095e692dd43db55927a8e0d7a65813415393091a71a9d452a9be4ef1              275 main/binary-amd64/Packages.gz
+SHA512:
+ bceb6e6f5544290abee52cac35316584573ab333170e666ed7c70ea69fdf85016a36e4f9a5dbf07bdfc5b9e663812fdadbd7e54df49b056fdd8cd835cf9d0ea9              169 Release
+ c3d1866d32133f0d56360917411aa04e5a1d9295f1701d176890e903c3a9bffb3ae8d2067e9edd9e0ac7f300fd4347cb4a7301b43df2b4bd003e3c5882c2e1d8              331 main/binary-amd64/Packages
+ 68846d6f41b32f384666061f36fca60567421f86085f0e6898092dad4f971b5d34f4077fd784785125954a30c7ac9f6098deacaa32795050e47b6373415fc4e1              275 main/binary-amd64/Packages.gz

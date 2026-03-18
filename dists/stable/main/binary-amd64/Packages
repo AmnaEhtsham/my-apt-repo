@@ -1,0 +1,11 @@
+Package: hello-world
+Version: 1.0
+Architecture: amd64
+Maintainer: You <you@example.com>
+Filename: pool/main/hello-world_1.0.deb
+Size: 2510
+MD5sum: ff43cff23d48309d2275e9ac7c774cca
+SHA1: dc1daaa2c0905ec6d30996d31744cbf2ef1278f3
+SHA256: c02aafbf5d15b207ffe2c2d2f99e551a32c279da550da0297f5264c3848b5e0f
+Description: Hello World in C
+
